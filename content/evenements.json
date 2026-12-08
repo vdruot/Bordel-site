@@ -3,14 +3,17 @@
     "titre": "TEST",
     "type": "Soirée",
     "date_debut": "2026-12-12",
+    "date_fin": "2026-12-08",
     "heure": "23h",
     "billetterie": "Billetterie en ligne",
+    "lien_billetterie": "https://buy.stripe.com/test_3cI8wI0so0wFbrl8mtd7q02",
     "affiche": "/images/uploads/affiche-bordel-expose-jaune.jpg"
   },
   {
     "titre": "Garage Disco",
     "type": "Soirée",
     "date_debut": "2026-12-31",
+    "date_fin": "2026-12-08",
     "heure": "23h",
     "billetterie": "Complet",
     "affiche": "/images/uploads/affiche-bordel-expose-orange.jpg"
@@ -40,6 +43,7 @@
     "titre": "Live électronique",
     "type": "Soirée",
     "date_debut": "2026-09-13",
+    "date_fin": "2026-12-08",
     "heure": "22h",
     "billetterie": "Billetterie en ligne"
   }
