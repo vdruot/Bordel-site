@@ -5,7 +5,7 @@
     "prix": "35 €",
     "description": "Tirage A3, papier mat, édition numérotée.",
     "image": "/images/uploads/moine-du-train.jpg",
-    "lien_paiement": "",
+    "lien_paiement": "https://buy.stripe.com/test_bJeeV6grm2ENfHBbyFd7q01",
     "epuise": false
   },
   {
@@ -14,7 +14,6 @@
     "prix": "35 €",
     "description": "Tirage A3, papier mat, édition numérotée.",
     "image": "/images/uploads/flotter.jpg",
-    "lien_paiement": "",
     "epuise": false
   },
   {
@@ -23,7 +22,6 @@
     "prix": "35 €",
     "description": "Tirage A3, papier mat, édition numérotée.",
     "image": "/images/uploads/main-de-pierre.jpg",
-    "lien_paiement": "",
     "epuise": false
   },
   {
@@ -32,7 +30,6 @@
     "prix": "35 €",
     "description": "Tirage A3, papier mat, édition numérotée.",
     "image": "/images/uploads/les-barques.jpg",
-    "lien_paiement": "",
     "epuise": false
   },
   {
@@ -41,7 +38,6 @@
     "prix": "35 €",
     "description": "Tirage A3, papier mat, édition numérotée.",
     "image": "/images/uploads/quai-aux-carpes.jpg",
-    "lien_paiement": "",
     "epuise": false
   },
   {
@@ -50,7 +46,6 @@
     "prix": "35 €",
     "description": "Tirage A3, papier mat, édition numérotée.",
     "image": "/images/uploads/tole-et-chrome.jpg",
-    "lien_paiement": "",
     "epuise": false
   },
   {
@@ -59,7 +54,6 @@
     "prix": "35 €",
     "description": "Tirage A3, papier mat, édition numérotée.",
     "image": "/images/uploads/vendeur-de-nuit.jpg",
-    "lien_paiement": "",
     "epuise": false
   },
   {
@@ -68,7 +62,6 @@
     "prix": "35 €",
     "description": "Tirage A3, papier mat, édition numérotée.",
     "image": "/images/uploads/victoire.jpg",
-    "lien_paiement": "",
     "epuise": false
   },
   {
@@ -76,8 +69,6 @@
     "categorie": "Merch",
     "prix": "32 €",
     "description": "Sérigraphie à la main sur coton épais. Coupe unisexe.",
-    "image": "",
-    "lien_paiement": "",
     "epuise": false
   },
   {
@@ -85,8 +76,6 @@
     "categorie": "Merch",
     "prix": "14 €",
     "description": "Toile écrue, wordmark imprimé en grand.",
-    "image": "",
-    "lien_paiement": "",
     "epuise": false
   },
   {
@@ -94,8 +83,6 @@
     "categorie": "Merch",
     "prix": "24 €",
     "description": "Broderie discrète, profil bas.",
-    "image": "",
-    "lien_paiement": "",
     "epuise": false
   }
 ]
