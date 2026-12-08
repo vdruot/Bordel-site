@@ -1,22 +1,18 @@
 [
   {
-    "titre": "Nuit d'ouverture",
+    "titre": "TEST",
     "type": "Soirée",
     "date_debut": "2026-12-12",
-    "date_fin": "",
     "heure": "23h",
     "billetterie": "Billetterie en ligne",
-    "lien_billetterie": "",
     "affiche": "/images/uploads/affiche-bordel-expose-jaune.jpg"
   },
   {
     "titre": "Garage Disco",
     "type": "Soirée",
     "date_debut": "2026-12-31",
-    "date_fin": "",
     "heure": "23h",
     "billetterie": "Complet",
-    "lien_billetterie": "",
     "affiche": "/images/uploads/affiche-bordel-expose-orange.jpg"
   },
   {
@@ -24,39 +20,27 @@
     "type": "Exposition",
     "date_debut": "2027-01-15",
     "date_fin": "2027-01-25",
-    "heure": "",
-    "billetterie": "Entrée libre",
-    "lien_billetterie": "",
-    "affiche": ""
+    "billetterie": "Entrée libre"
   },
   {
     "titre": "Nuits de garage",
     "type": "Exposition",
     "date_debut": "2027-02-05",
     "date_fin": "2027-02-15",
-    "heure": "",
-    "billetterie": "Entrée libre",
-    "lien_billetterie": "",
-    "affiche": ""
+    "billetterie": "Entrée libre"
   },
   {
     "titre": "Bordel Expose",
     "type": "Exposition",
     "date_debut": "2026-10-01",
     "date_fin": "2026-10-10",
-    "heure": "",
-    "billetterie": "Entrée libre",
-    "lien_billetterie": "",
-    "affiche": ""
+    "billetterie": "Entrée libre"
   },
   {
     "titre": "Live électronique",
     "type": "Soirée",
     "date_debut": "2026-09-13",
-    "date_fin": "",
     "heure": "22h",
-    "billetterie": "Billetterie en ligne",
-    "lien_billetterie": "",
-    "affiche": ""
+    "billetterie": "Billetterie en ligne"
   }
 ]
