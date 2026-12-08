@@ -1,0 +1,101 @@
+[
+  {
+    "nom": "Le moine du train",
+    "categorie": "Photo",
+    "prix": "35 €",
+    "description": "Tirage A3, papier mat, édition numérotée.",
+    "image": "/images/uploads/moine-du-train.jpg",
+    "lien_paiement": "",
+    "epuise": false
+  },
+  {
+    "nom": "Flotter",
+    "categorie": "Photo",
+    "prix": "35 €",
+    "description": "Tirage A3, papier mat, édition numérotée.",
+    "image": "/images/uploads/flotter.jpg",
+    "lien_paiement": "",
+    "epuise": false
+  },
+  {
+    "nom": "La main de pierre",
+    "categorie": "Photo",
+    "prix": "35 €",
+    "description": "Tirage A3, papier mat, édition numérotée.",
+    "image": "/images/uploads/main-de-pierre.jpg",
+    "lien_paiement": "",
+    "epuise": false
+  },
+  {
+    "nom": "Les barques",
+    "categorie": "Photo",
+    "prix": "35 €",
+    "description": "Tirage A3, papier mat, édition numérotée.",
+    "image": "/images/uploads/les-barques.jpg",
+    "lien_paiement": "",
+    "epuise": false
+  },
+  {
+    "nom": "Le quai aux carpes",
+    "categorie": "Photo",
+    "prix": "35 €",
+    "description": "Tirage A3, papier mat, édition numérotée.",
+    "image": "/images/uploads/quai-aux-carpes.jpg",
+    "lien_paiement": "",
+    "epuise": false
+  },
+  {
+    "nom": "Tôle et chrome",
+    "categorie": "Photo",
+    "prix": "35 €",
+    "description": "Tirage A3, papier mat, édition numérotée.",
+    "image": "/images/uploads/tole-et-chrome.jpg",
+    "lien_paiement": "",
+    "epuise": false
+  },
+  {
+    "nom": "Vendeur de nuit",
+    "categorie": "Photo",
+    "prix": "35 €",
+    "description": "Tirage A3, papier mat, édition numérotée.",
+    "image": "/images/uploads/vendeur-de-nuit.jpg",
+    "lien_paiement": "",
+    "epuise": false
+  },
+  {
+    "nom": "Victoire",
+    "categorie": "Photo",
+    "prix": "35 €",
+    "description": "Tirage A3, papier mat, édition numérotée.",
+    "image": "/images/uploads/victoire.jpg",
+    "lien_paiement": "",
+    "epuise": false
+  },
+  {
+    "nom": "Tee scribble noir",
+    "categorie": "Merch",
+    "prix": "32 €",
+    "description": "Sérigraphie à la main sur coton épais. Coupe unisexe.",
+    "image": "",
+    "lien_paiement": "",
+    "epuise": false
+  },
+  {
+    "nom": "Tote bag garage",
+    "categorie": "Merch",
+    "prix": "14 €",
+    "description": "Toile écrue, wordmark imprimé en grand.",
+    "image": "",
+    "lien_paiement": "",
+    "epuise": false
+  },
+  {
+    "nom": "Casquette logo",
+    "categorie": "Merch",
+    "prix": "24 €",
+    "description": "Broderie discrète, profil bas.",
+    "image": "",
+    "lien_paiement": "",
+    "epuise": false
+  }
+]
