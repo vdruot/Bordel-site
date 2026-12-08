@@ -1,0 +1,76 @@
+# Configuration du CMS (Pages CMS, app.pagescms.org)
+# Définit les formulaires « Événements » et « Boutique » et le dossier des images.
+
+media:
+  input: images/uploads
+  output: /images/uploads
+
+content:
+  - name: evenements
+    label: Événements
+    type: file
+    path: content/evenements.json
+    format: json
+    list: true
+    fields:
+      - name: titre
+        label: Titre
+        type: string
+        required: true
+      - name: type
+        label: Type
+        type: select
+        options:
+          values: [Soirée, Exposition]
+      - name: date_debut
+        label: Date (ou premier jour de l'expo)
+        type: date
+      - name: date_fin
+        label: Dernier jour (expos uniquement, sinon vide)
+        type: date
+      - name: heure
+        label: Heure d'ouverture (ex. 23h)
+        type: string
+      - name: billetterie
+        label: Billetterie
+        type: select
+        options:
+          values: [Billetterie en ligne, Entrée libre, Complet]
+      - name: lien_billetterie
+        label: Lien de la billetterie (Shotgun, Stripe…)
+        type: string
+      - name: affiche
+        label: Affiche (apparaît au survol)
+        type: image
+
+  - name: boutique
+    label: Boutique
+    type: file
+    path: content/boutique.json
+    format: json
+    list: true
+    fields:
+      - name: nom
+        label: Nom
+        type: string
+        required: true
+      - name: categorie
+        label: Catégorie
+        type: select
+        options:
+          values: [Photo, Merch]
+      - name: prix
+        label: Prix (ex. 35 €)
+        type: string
+      - name: description
+        label: Description courte
+        type: text
+      - name: image
+        label: Image
+        type: image
+      - name: lien_paiement
+        label: Lien de paiement Stripe
+        type: string
+      - name: epuise
+        label: Épuisé
+        type: boolean
