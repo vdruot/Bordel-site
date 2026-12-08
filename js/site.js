@@ -151,7 +151,7 @@
     mx2.textContent = kind === "billet"
       ? "La billetterie en ligne pour cet événement arrive. Écris-nous pour réserver ta place, on te confirme rapidement."
       : "La vente en ligne arrive bientôt. En attendant, écris-nous pour réserver \u00ab " + name + " \u00bb.";
-    ml.href = "mailto:contact@bordel-bordeaux.fr?subject=" + encodeURIComponent((kind === "billet" ? "Réservation " : "Commande ") + name);
+    ml.href = "mailto:contact@bordel.events?subject=" + encodeURIComponent((kind === "billet" ? "Réservation " : "Commande ") + name);
     backdrop.setAttribute("data-open", "true");
   }
 
